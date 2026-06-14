@@ -10,7 +10,7 @@ x-app-security: &app-security
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:18-alpine
     container_name: osamanager-postgres
     restart: unless-stopped
     environment:
