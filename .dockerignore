@@ -1,0 +1,17 @@
+.git/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ty/
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+.env
+.env.*
+!.env.example
+!.env.exemple
+kubeconfig*.yaml
+Dockerfile

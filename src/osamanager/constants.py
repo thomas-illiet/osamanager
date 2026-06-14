@@ -1,0 +1,29 @@
+PROJECT_SEQUENCE_DIGITS = 8
+PROJECT_SEQUENCE_MAX = 99_999_999
+PROJECT_NAME_PREFIX = "ns"
+
+OPENSHIFT_QUOTA_GROUP = "quota.openshift.io"
+OPENSHIFT_QUOTA_VERSION = "v1"
+CLUSTER_RESOURCE_QUOTA_KIND = "ClusterResourceQuota"
+CLUSTER_RESOURCE_QUOTA_PLURAL = "clusterresourcequotas"
+CLUSTER_RESOURCE_QUOTA_PREFIX = "app-"
+
+OPENSHIFT_PROJECT_GROUP = "project.openshift.io"
+OPENSHIFT_PROJECT_VERSION = "v1"
+OPENSHIFT_PROJECT_KIND = "Project"
+OPENSHIFT_PROJECT_PLURAL = "projects"
+OPENSHIFT_DISPLAY_NAME_ANNOTATION = "openshift.io/display-name"
+OPENSHIFT_DESCRIPTION_ANNOTATION = "openshift.io/description"
+
+KUBERNETES_RBAC_GROUP = "rbac.authorization.k8s.io"
+KUBERNETES_RBAC_VERSION = "v1"
+CLUSTER_ROLE_KIND = "ClusterRole"
+ROLE_BINDING_KIND = "RoleBinding"
+
+APPLICATION_LABEL = "osamanager.io/application"
+ENVIRONMENT_LABEL = "osamanager.io/env"
+PROJECT_APPLICATION_LABEL = "application"
+MANAGED_ANNOTATION = "osamanager.io/managed"
+
+DNS_LABEL_PATTERN = r"^[a-z0-9]([-a-z0-9]*[a-z0-9])?$"
+DNS_LABEL_MAX_LENGTH = 63

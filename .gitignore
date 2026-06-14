@@ -1,0 +1,14 @@
+.venv/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ty/
+.env
+.env.*
+!.env.example
+!.env.exemple
+kubeconfig*.yaml
